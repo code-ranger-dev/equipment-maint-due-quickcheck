@@ -1,12 +1,12 @@
-# equipment-maint-quickcheck
+# equipment-maint-due-quickcheck
 
-> Equipment Maint Quick Check — an Agent skill package compliant with the `SKILL.md` specification.
+> Equipment Maintenance Due Quickcheck — an Agent skill package compliant with the `SKILL.md` specification.
 
-Enter your equipment fields; get a maintenance ledger check: missing fields, due services and expiring certificates.
+Paste equipment ID, model, commissioning date, service cycle and last service; get missing ledger fields, due and overdue maintenance, expiring certificates, inspection items and spare-part use. Free version, ledger check only.
 
 ## What this skill does
 
-Enter your equipment fields; get a maintenance ledger check: missing fields, due services and expiring certificates.
+Paste equipment ID, model, commissioning date, service cycle and last service; get missing ledger fields, due and overdue maintenance, expiring certificates, inspection items and spare-part use. Free version, ledger check only.
 
 ## Usage
 
